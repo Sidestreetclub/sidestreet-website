@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sidestreet.club – Coming soon</title>
-<meta name="claude:search" content="Landing page of Sidestreet.club, a network for creative travelers. People share their travel status, meet others on the spot, discover guides to aesthetic places and join run, yoga and gym meetups. A welcome pop-up explains that the site is currently collecting its first members. Light editorial design in cream, black and orange with a waitlist sign-up. Similar to a mix of travel community, social network and city guide.">
+<title>Sidestreet.club – Demo</title>
+<meta name="claude:search" content="Demo landing page of Sidestreet.club, a network for creative travelers. People share their travel status, meet others on the spot, discover guides to aesthetic places and join run, yoga and gym meetups. A welcome pop-up explains that the site is currently collecting its first members. Light editorial design in cream, black and orange with a waitlist sign-up. Similar to a mix of travel community, social network and city guide.">
+<meta name="description" content="Sidestreet is a club for creative travelers: share your status, meet people on the spot, find aesthetic places and move together. Join the waitlist.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%9B%A3%EF%B8%8F%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -27,7 +29,7 @@ nav .logo svg{width:68px;height:19px}
 nav .links{margin-left:auto;display:flex;gap:24px;font-size:15px}
 nav .links a{text-decoration:none;color:var(--mut)}nav .links a:hover{color:var(--ink)}
 .btn{display:inline-block;background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:12px 22px;font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer;min-height:44px}
-.btn:hover{background:var(--acc);color:#fff}
+.btn:not(:disabled):hover{background:var(--acc);color:#fff}
 .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding:72px 0 56px}
 .hero p.lead{font-size:20px;color:var(--mut);max-width:520px;margin:24px 0 28px}
 .tag{display:inline-block;font:600 12px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--mut);margin-bottom:22px}
@@ -86,11 +88,11 @@ footer .wrap{display:flex;gap:24px;flex-wrap:wrap;align-items:center}footer .r{m
 .pts div{border-top:3px solid #FF6B35;padding-top:16px}.pts h3{margin:0 0 8px;font-size:20px}.pts p{margin:0;color:#B8B1A3;font-size:16px}
 .cta{background:#141413;color:#F4F0E8;border:1px solid #34332F}
 @media (max-width:860px){.move{padding:60px 0}}
-dialog#welcome{border:0;padding:0;background:none;color:#F4F0E8;width:min(92vw,520px);max-width:none;max-height:none;overflow:visible}
-dialog#welcome::backdrop{background:rgba(20,20,19,.66);backdrop-filter:blur(5px)}
-dialog#welcome[open]{animation:pop .45s cubic-bezier(.2,.8,.2,1)}
+dialog.dg{border:0;padding:0;background:none;color:#F4F0E8;width:min(92vw,520px);max-width:none;max-height:none;overflow:visible}
+dialog.dg::backdrop{background:rgba(20,20,19,.66);backdrop-filter:blur(5px)}
+dialog.dg[open]{animation:pop .45s cubic-bezier(.2,.8,.2,1)}
 @keyframes pop{from{opacity:0;transform:translateY(24px) scale(.97)}}
-body:has(dialog#welcome[open]){overflow:hidden}
+body:has(dialog.dg[open]){overflow:hidden}
 .dlg{--acc:#FF6B35;position:relative;background:#141413;border:1px solid #34332F;border-radius:26px;padding:36px 32px 28px;max-height:calc(100dvh - 48px);overflow:auto;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
 .dlg .wm{width:84px;height:24px;color:#F4F0E8;display:block}
 .dlg .wl{display:block;margin:22px 0 0;font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#FF6B35}
@@ -115,6 +117,12 @@ body:has(dialog#welcome[open]){overflow:hidden}
 @keyframes bar{to{transform:translateX(-50%)}}
 nav .links a.btn{color:var(--bg)}
 nav .links a.btn:hover{color:#141413}
+.ok{flex-basis:100%;display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.45;color:var(--mut);text-align:left;margin-top:6px;cursor:pointer}
+.sign .ok input,.cta .sign .ok input{flex:none;min-width:0;min-height:0;width:20px;height:20px;margin:1px 0 0;padding:0;border:0;border-radius:4px;background:none;accent-color:var(--acc);cursor:pointer}
+.ok a{color:inherit;text-underline-offset:3px}
+.cta .ok{color:#B8B1A3}.cta .ok a{color:#F4F0E8}
+.sign input[type="email"][readonly]{opacity:.6;cursor:not-allowed}
+.btn:disabled{opacity:.45;cursor:not-allowed}
 </style>
 </head>
 <body>
@@ -122,16 +130,17 @@ nav .links a.btn:hover{color:#141413}
 <a class="bar" href="#anmelden" aria-label="We’re collecting our first members. Join the waitlist."><div class="bt"><div class="g"><span>We’re just getting started</span><i></i><span>Collecting our first members</span><i></i><span>The doors open when enough of us are here</span><i></i><span>Be one of the first on the side street</span><i></i><span>Join the waitlist →</span><i></i></div><div class="g" aria-hidden="true"><span>We’re just getting started</span><i></i><span>Collecting our first members</span><i></i><span>The doors open when enough of us are here</span><i></i><span>Be one of the first on the side street</span><i></i><span>Join the waitlist →</span><i></i></div><div class="g" aria-hidden="true"><span>We’re just getting started</span><i></i><span>Collecting our first members</span><i></i><span>The doors open when enough of us are here</span><i></i><span>Be one of the first on the side street</span><i></i><span>Join the waitlist →</span><i></i></div><div class="g" aria-hidden="true"><span>We’re just getting started</span><i></i><span>Collecting our first members</span><i></i><span>The doors open when enough of us are here</span><i></i><span>Be one of the first on the side street</span><i></i><span>Join the waitlist →</span><i></i></div></div></a>
 <header><div class="wrap"><nav>
 <a class="logo" href="#top" aria-label="Sidestreet.club home"><svg><use href="#m"/></svg></a>
-<div class="links"><a href="#idee">Idea</a><a href="#ablauf">How it works</a><a href="#move">Move</a><a href="#anmelden">Waitlist</a><a class="btn" href="#top">Sign in</a></div>
+<div class="links"><a href="#idee">Idea</a><a href="#ablauf">How it works</a><a href="#move">Move</a><a href="#anmelden">Waitlist</a><a class="btn" href="#top" data-open="signin">Sign in</a></div>
 </nav></div></header>
 <main id="top">
 <div class="wrap">
 <div class="hero">
 <div>
-<span class="tag">Coming soon</span>
+<span class="tag">Demo · coming soon</span>
 <h1>The best places are on the <em>side street.</em></h1>
 <p class="lead">Sidestreet connects creative travelers. Share your status, meet people on the spot and discover small, aesthetic places that no travel guide lists and train together along the way.</p>
-<form class="sign" novalidate><p style="position:absolute;left:-9999px" aria-hidden="true"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p><input type="email" name="email" required placeholder="Your email address" aria-label="Email address" autocomplete="email"><button class="btn" type="submit">Join the waitlist</button><label style="display:block;width:100%;flex-basis:100%;font-size:12px;line-height:1.4;margin-top:8px"><input type="checkbox" name="consent" required style="width:auto;margin-right:6px">I agree to receive updates about Sidestreet.club by email. Details in the <a href="/datenschutz.html">privacy policy</a>.</label><p class="msg" role="status"></p></form>
+<form class="sign" novalidate><input type="email" required placeholder="Your email address" aria-label="Email address" autocomplete="email"><button class="btn" type="submit">Join the waitlist</button><label class="ok"><input type="checkbox" required><span>I’ve read the <a href="#top" data-open="privacy">privacy policy</a> and want to receive the Sidestreet newsletter. I can unsubscribe at any time.</span></label>
+<p class="msg" role="status"></p></form>
 </div>
 <div class="cards" aria-label="Example view of the app">
 <div class="card a"><div class="who"><div class="av">M</div><div><strong>Mara</strong><br><span style="color:var(--mut);font-size:14px">Photographer</span></div><span class="pill">Example</span></div>
@@ -183,11 +192,12 @@ nav .links a.btn:hover{color:#141413}
 <section id="anmelden"><div class="wrap"><div class="cta">
 <h2>Be there when the <em>side street</em> opens.</h2>
 <p>Sign up and be among the first to know when Sidestreet launches.</p>
-<form class="sign" novalidate><p style="position:absolute;left:-9999px" aria-hidden="true"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p><input type="email" name="email" required placeholder="Your email address" aria-label="Email address" autocomplete="email"><button class="btn" type="submit">Sign up</button><label style="display:block;width:100%;flex-basis:100%;font-size:12px;line-height:1.4;margin-top:8px"><input type="checkbox" name="consent" required style="width:auto;margin-right:6px">I agree to receive updates about Sidestreet.club by email. Details in the <a href="/datenschutz.html">privacy policy</a>.</label><p class="msg" role="status"></p></form>
+<form class="sign" novalidate><input type="email" required placeholder="Your email address" aria-label="Email address" autocomplete="email"><button class="btn" type="submit">Sign up</button><label class="ok"><input type="checkbox" required><span>I’ve read the <a href="#top" data-open="privacy">privacy policy</a> and want to receive the Sidestreet newsletter. I can unsubscribe at any time.</span></label>
+<p class="msg" role="status"></p></form>
 </div></div></section>
 </main>
-<footer><div class="wrap"><svg style="width:68px;height:19px"><use href="#m"/></svg><span>© 2026 Sidestreet.club</span><div class="r"><a href="/impressum.html">Imprint</a><a href="/datenschutz.html">Privacy</a></div></div></footer>
-<dialog id="welcome" aria-labelledby="wt"><div class="dlg">
+<footer><div class="wrap"><svg style="width:68px;height:19px"><use href="#m"/></svg><span>© 2026 Sidestreet.club · Demo version</span><div class="r"><a href="#top">Imprint</a><a href="#top" data-open="privacy">Privacy</a></div></div></footer>
+<dialog id="welcome" class="dg" aria-labelledby="wt"><div class="dlg">
 <button class="x" type="button" data-close aria-label="Close">×</button>
 <svg class="wm" aria-hidden="true"><use href="#m"/></svg>
 <span class="wl">Before we open the doors</span>
@@ -195,37 +205,70 @@ nav .links a.btn:hover{color:#141413}
 <p>Sidestreet is a club for creative travelers. You share where you are, meet people on the spot, find small aesthetic places and move together.</p>
 <p>Right now we’re collecting our first members. A network is only as good as the people in it, and only together can we build the full vision. So we’re opening the doors once enough of us are here.</p>
 <p>Take a look around, read what we’re building and decide for yourself if you want in.</p>
-<div class="wb"><button class="btn" id="wjoin" type="button">Join the waitlist</button><button class="lk" type="button" data-close>Look around first</button></div>
+<div class="wb"><button class="btn" data-join type="button">Join the waitlist</button><button class="lk" type="button" data-close>Look around first</button></div>
+<div class="dr" aria-hidden="true"></div>
+</div></dialog>
+<dialog id="signin" class="dg" aria-labelledby="st"><div class="dlg">
+<button class="x" type="button" data-close aria-label="Close">×</button>
+<svg class="wm" aria-hidden="true"><use href="#m"/></svg>
+<span class="wl">Sign in · Coming soon</span>
+<h2 id="st">The door’s not <em>open yet.</em></h2>
+<p>Sign in arrives with the launch. Until then we’re collecting our first members and building the street, one stripe at a time.</p>
+<p>Join the waitlist and we’ll let you know the moment your key works.</p>
+<div class="wb"><button class="btn" type="button" data-join>Join the waitlist</button><button class="lk" type="button" data-close>Okay, got it</button></div>
+<div class="dr" aria-hidden="true"></div>
+</div></dialog>
+<dialog id="privacy" class="dg" aria-labelledby="pt"><div class="dlg">
+<button class="x" type="button" data-close aria-label="Close">×</button>
+<svg class="wm" aria-hidden="true"><use href="#m"/></svg>
+<span class="wl">Privacy</span>
+<h2 id="pt">Privacy <em>policy</em></h2>
+<p>Our privacy policy is being finalised and will be published here before Sidestreet launches.</p>
+<div class="wb"><button class="btn" type="button" data-close>Close</button></div>
 <div class="dr" aria-hidden="true"></div>
 </div></dialog>
 <script>
-document.querySelectorAll(".sign").forEach(function(f){
-  f.addEventListener("submit",function(e){
-    e.preventDefault();
-    var i=f.querySelector('input[type="email"]'),c=f.querySelector('input[name="consent"]'),m=f.querySelector(".msg");
-    if(!i.checkValidity()||!i.value.trim()){m.textContent="Please enter a valid email address.";i.focus();return;}
-    if(!c.checked){m.textContent="Please tick the box to agree.";return;}
-    m.textContent="Sending…";
-    var co=f.querySelector('input[name="company"]');
-    fetch("/.netlify/functions/subscribe",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:i.value.trim(),consent:true,company:co?co.value:""})})
-      .then(function(r){if(!r.ok)throw 0;m.textContent="Almost there! Check your inbox and confirm your email.";i.value="";c.checked=false;})
-      .catch(function(){m.textContent="Something went wrong. Please try again.";});
-  });
-});
 (function(){
-  var d=document.getElementById("welcome");
-  if(!d||typeof d.showModal!=="function")return;
-  function done(){try{sessionStorage.setItem("sidestreet-welcome","1");}catch(e){}}
-  d.addEventListener("close",done);
-  d.addEventListener("click",function(e){if(e.target===d)d.close();});
-  d.querySelectorAll("[data-close]").forEach(function(b){b.addEventListener("click",function(){d.close();});});
-  document.getElementById("wjoin").addEventListener("click",function(){
-    d.close();window.scrollTo({top:0});
-    var i=document.querySelector(".hero .sign input");
-    if(i)setTimeout(function(){i.focus();},250);
+  var hero=document.querySelector(".hero .sign");
+  document.querySelectorAll("dialog.dg").forEach(function(d){
+    d.addEventListener("click",function(e){if(e.target===d)d.close();});
+    d.querySelectorAll("[data-close]").forEach(function(b){b.addEventListener("click",function(){d.close();});});
+    d.querySelectorAll("[data-join]").forEach(function(b){b.addEventListener("click",function(){
+      d.close();window.scrollTo({top:0});
+      var c=hero&&hero.querySelector('input[type="checkbox"]');
+      if(c)setTimeout(function(){c.focus();},250);
+    });});
   });
-  var seen=false;try{seen=sessionStorage.getItem("sidestreet-welcome")==="1";}catch(e){}
-  if(!seen)setTimeout(function(){d.showModal();},500);
+  document.querySelectorAll("[data-open]").forEach(function(a){a.addEventListener("click",function(e){
+    e.preventDefault();
+    var d=document.getElementById(a.dataset.open);
+    if(d&&typeof d.showModal==="function"&&!d.open)d.showModal();
+  });});
+  document.querySelectorAll(".sign").forEach(function(f){
+    var i=f.querySelector('input[type="email"]'),c=f.querySelector('input[type="checkbox"]'),b=f.querySelector('button[type="submit"]'),m=f.querySelector(".msg");
+    var need="Please tick the box below first, then you can enter your email.";
+    function sync(){
+      i.readOnly=!c.checked;i.setAttribute("aria-readonly",String(!c.checked));b.disabled=!c.checked;
+      if(c.checked&&m.dataset.t==="need"){m.textContent="";m.dataset.t="";}
+    }
+    function hint(){if(!c.checked){m.textContent=need;m.dataset.t="need";}}
+    sync();
+    c.addEventListener("change",function(){sync();if(c.checked)i.focus();});
+    i.addEventListener("focus",hint);i.addEventListener("click",hint);
+    f.addEventListener("submit",function(e){
+      e.preventDefault();
+      if(!c.checked){hint();c.focus();return;}
+      if(!i.checkValidity()||!i.value.trim()){m.dataset.t="";m.textContent="Please enter a valid email address.";i.focus();return;}
+      m.dataset.t="";m.textContent="Thanks, you’re in! (Demo: the address isn’t saved yet.)";
+      i.value="";c.checked=false;sync();
+    });
+  });
+  var w=document.getElementById("welcome");
+  if(w&&typeof w.showModal==="function"){
+    w.addEventListener("close",function(){try{sessionStorage.setItem("sidestreet-welcome","1");}catch(e){}});
+    var seen=false;try{seen=sessionStorage.getItem("sidestreet-welcome")==="1";}catch(e){}
+    if(!seen)setTimeout(function(){w.showModal();},500);
+  }
 })();
 </script>
 </body>
