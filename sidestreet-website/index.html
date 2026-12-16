@@ -261,4 +261,18 @@ nav .links a.btn:hover{color:#141413}
       if(!i.checkValidity()||!i.value.trim()){m.dataset.t="";m.textContent="Please enter a valid email address.";i.focus();return;}
       m.dataset.t="";m.textContent="Sending…";b.disabled=true;
       var co=f.querySelector('input[name="company"]');
-      fetch("/.netlify/functions/s
+      fetch("/.netlify/functions/subscribe",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:i.value.trim(),consent:true,company:co?co.value:""})})
+        .then(function(r){if(!r.ok)throw 0;m.textContent="Almost there! Check your inbox and confirm your email.";i.value="";c.checked=false;sync();})
+        .catch(function(){m.textContent="Something went wrong. Please try again.";sync();});
+    });
+  });
+  var w=document.getElementById("welcome");
+  if(w&&typeof w.showModal==="function"){
+    w.addEventListener("close",function(){try{sessionStorage.setItem("sidestreet-welcome","1");}catch(e){}});
+    var seen=false;try{seen=sessionStorage.getItem("sidestreet-welcome")==="1";}catch(e){}
+    if(!seen)setTimeout(function(){w.showModal();},500);
+  }
+})();
+</script>
+</body>
+</html>
