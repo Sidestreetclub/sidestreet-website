@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sidestreet.club – Coming soon</title>
+<meta name="claude:search" content="Landing page of Sidestreet.club, a network for creative travelers. People share their travel status, meet others on the spot, discover guides to aesthetic places and join run, yoga and gym meetups. A welcome pop-up explains that the site is currently collecting its first members. Light editorial design in cream, black and orange with a waitlist sign-up. Similar to a mix of travel community, social network and city guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4F0E8;--surf:#FBF8F2;--ink:#141413;--mut:#5E5849;--line:#DDD6C6;--acc:#E85A1F;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141413;--surf:#1D1D1B;--ink:#F4F0E8;--mut:#B8B1A3;--line:#34332F;--acc:#FF6B35}}
+:root[data-theme="dark"]{--bg:#141413;--surf:#1D1D1B;--ink:#F4F0E8;--mut:#B8B1A3;--line:#34332F;--acc:#FF6B35}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Inter,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,.it{font-family:Archivo,Inter,sans-serif;font-style:italic;font-weight:800;text-transform:uppercase;letter-spacing:-.01em;line-height:1.02;margin:0}
+h1{font-size:clamp(40px,7vw,84px)}h2{font-size:clamp(30px,4.4vw,52px)}
+em{font-style:inherit;color:var(--acc)}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:28px;height:64px}
+nav .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:15px}
+nav .logo svg{width:68px;height:19px}
+nav .links{margin-left:auto;display:flex;gap:24px;font-size:15px}
+nav .links a{text-decoration:none;color:var(--mut)}nav .links a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:12px 22px;font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer;min-height:44px}
+.btn:hover{background:var(--acc);color:#fff}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding:72px 0 56px}
+.hero p.lead{font-size:20px;color:var(--mut);max-width:520px;margin:24px 0 28px}
+.tag{display:inline-block;font:600 12px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--mut);margin-bottom:22px}
+.sign{display:flex;gap:8px;max-width:500px;flex-wrap:wrap}
+.sign input{flex:1;min-width:200px;min-height:48px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);background:var(--surf);color:var(--ink);font:400 16px Inter,sans-serif}
+.sign input:focus-visible,.btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.msg{flex-basis:100%;font-size:14px;color:var(--mut);margin:4px 0 0;min-height:21px}
+.cards{position:relative;display:grid;gap:14px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 14px 30px -18px rgba(0,0,0,.35)}
+.card.a{transform:rotate(-1.5deg)}.card.c{transform:rotate(1.2deg);margin-left:28px}
+.who{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.av{width:42px;height:42px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:800 italic 18px Archivo,sans-serif}
+.pill{margin-left:auto;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:3px 9px}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:15px}dt{color:var(--mut)}dd{margin:0;font-weight:500}
+.on{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-size:14px;font-weight:600;background:var(--ink);color:var(--bg);border-radius:999px;padding:7px 14px}
+.on i{width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.card.b{background:var(--acc);border-color:var(--acc);color:#141413}
+.card.b small,.card.c small{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.75;margin-bottom:6px}
+.card.b strong,.card.c strong{font-size:17px;font-weight:600}
+.road{height:56px;background:var(--ink);border-radius:10px;position:relative;overflow:hidden}
+.road::after{content:"";position:absolute;left:0;right:0;top:50%;height:4px;margin-top:-2px;background:linear-gradient(90deg,var(--bg) 50%,transparent 50%);background-size:56px 4px;animation:go 1s linear infinite}
+@keyframes go{to{background-position-x:-56px}}
+.mq{overflow:hidden;margin:22px 0 0}
+.mq div{display:flex;gap:14px;width:max-content;animation:mq 32s linear infinite}
+.mq span{font:800 italic 15px Archivo,sans-serif;text-transform:uppercase;border:1.5px solid var(--ink);border-radius:8px;padding:8px 16px;white-space:nowrap}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:88px 0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.split p{font-size:19px;color:var(--mut);margin:0 0 16px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-top:40px}
+.step{border-top:3px solid var(--ink);padding-top:16px}
+.step b{font:800 italic 40px Archivo,sans-serif;color:var(--acc)}
+.step h3{margin:6px 0 8px;font-size:20px}.step p{margin:0;color:var(--mut);font-size:16px}
+.cta{background:var(--ink);color:var(--bg);border-radius:28px;padding:64px 40px;text-align:center}
+.cta h2{max-width:720px;margin:0 auto 14px}.cta p{color:#B8B1A3;margin:0 auto 28px;max-width:480px}
+.cta .sign{margin:0 auto;justify-content:center}.cta .sign input{border-color:#F4F0E8;background:#1D1D1B;color:#F4F0E8}
+.cta .btn{background:#FF6B35;color:#141413}.cta .msg{color:#B8B1A3;text-align:center}
+footer{border-top:1px solid var(--line);padding:32px 0 40px;font-size:14px;color:var(--mut)}
+footer .wrap{display:flex;gap:24px;flex-wrap:wrap;align-items:center}footer .r{margin-left:auto;display:flex;gap:20px}
+@media (max-width:860px){.hero,.split{grid-template-columns:1fr;gap:36px}.hero{padding-top:44px}nav .links a:not(.btn){display:none}.card.c{margin-left:0}section{padding:60px 0}.cta{padding:48px 22px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+.cta em{color:#FF6B35}
+.move{background:#141413;color:#F4F0E8;padding:88px 0;border-top:1px solid #34332F;border-bottom:1px solid #34332F}
+.move h2{margin:0 0 16px}.move em{color:#FF6B35}
+.mlead{font-size:19px;color:#B8B1A3;max-width:620px;margin:0}
+.sp{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:40px}
+.sc{background:#1D1D1B;border:1px solid #34332F;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.sc svg{width:100%;height:96px}
+.sc .w{font:800 italic 48px/1 Archivo,sans-serif;text-transform:uppercase}
+.sc .meta{color:#B8B1A3;font-size:15px}.sc .meta b{color:#F4F0E8;font-weight:600;font-size:17px}
+.sc .row{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #34332F;padding-top:14px;margin-top:auto;font-size:14px;font-weight:600}
+.sc .ex{font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:#B8B1A3;border:1px solid #34332F;border-radius:999px;padding:3px 9px}
+.also{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:28px 0 0;font-size:14px;color:#B8B1A3}
+.also span{border:1.5px solid #F4F0E8;border-radius:999px;padding:6px 14px;color:#F4F0E8;font-weight:500}
+.pts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;margin-top:48px}
+.pts div{border-top:3px solid #FF6B35;padding-top:16px}.pts h3{margin:0 0 8px;font-size:20px}.pts p{margin:0;color:#B8B1A3;font-size:16px}
+.cta{background:#141413;color:#F4F0E8;border:1px solid #34332F}
+@media (max-width:860px){.move{padding:60px 0}}
+dialog#welcome{border:0;padding:0;background:none;color:#F4F0E8;width:min(92vw,520px);max-width:none;max-height:none;overflow:visible}
+dialog#welcome::backdrop{background:rgba(20,20,19,.66);backdrop-filter:blur(5px)}
+dialog#welcome[open]{animation:pop .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.97)}}
+body:has(dialog#welcome[open]){overflow:hidden}
+.dlg{--acc:#FF6B35;position:relative;background:#141413;border:1px solid #34332F;border-radius:26px;padding:36px 32px 28px;max-height:calc(100dvh - 48px);overflow:auto;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.dlg .wm{width:84px;height:24px;color:#F4F0E8;display:block}
+.dlg .wl{display:block;margin:22px 0 0;font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#FF6B35}
+.dlg h2{margin:10px 0 16px;font-size:clamp(30px,7vw,42px)}.dlg em{color:#FF6B35}
+.dlg p{margin:0 0 12px;color:#B8B1A3;font-size:16px;line-height:1.55}.dlg p:first-of-type{color:#F4F0E8;font-size:17px}
+.dlg .x{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1px solid #34332F;background:none;color:#F4F0E8;font:400 24px/1 Inter,sans-serif;cursor:pointer}
+.dlg .x:hover{background:#1D1D1B}
+.dlg .wb{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:22px}
+.dlg .btn{background:#FF6B35;color:#141413}.dlg .btn:hover{background:#F4F0E8;color:#141413}
+.dlg .lk{background:none;border:0;color:#F4F0E8;font:500 15px Inter,sans-serif;text-decoration:underline;text-underline-offset:4px;padding:12px 8px;min-height:44px;cursor:pointer}
+.dlg .x:focus-visible,.dlg .lk:focus-visible,.dlg .btn:focus-visible{outline:3px solid #FF6B35;outline-offset:2px}
+.dlg .dr{height:12px;border-radius:6px;background:#1D1D1B;margin-top:26px;position:relative;overflow:hidden}
+.dlg .dr::after{content:"";position:absolute;left:0;right:0;top:50%;height:3px;margin-top:-1.5px;background:linear-gradient(90deg,#FF6B35 50%,transparent 50%);background-size:40px 3px;animation:godr 1.1s linear infinite}
+@keyframes godr{to{background-position-x:-40px}}
+.bar{display:block;background:#FF6B35;color:#141413;overflow:hidden;text-decoration:none;height:40px}
+.bt{display:flex;width:max-content;animation:bar 50s linear infinite}
+.bar .g{display:flex;align-items:center;flex:none}
+.bar span{font:800 italic 13px/40px Archivo,sans-serif;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
+.bar i{display:block;width:24px;height:9px;background:#141413;transform:skewX(-24deg);margin:0 30px;flex:none}
+.bar:hover .bt,.bar:focus-visible .bt{animation-play-state:paused}
+.bar:focus-visible{outline:3px solid #141413;outline-offset:-3px}
+@keyframes bar{to{transform:translateX(-50%)}}
+nav .links a.btn{color:var(--bg)}
+nav .links a.btn:hover{color:#141413}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="m" viewBox="-10 14 300 80"><g transform="skewX(-10)"><path d="M66 26H34A14 14 0 0 0 34 54H50A14 14 0 0 1 50 82H14" stroke="currentColor" stroke-width="14" fill="none"/><rect x="80" y="19" width="76" height="14" fill="currentColor"/><rect x="107" y="19" width="14" height="70" fill="currentColor"/><polygon points="162,19 284,19 276,27 162,27" fill="currentColor"/><polygon points="162,31 250,31 242,39 162,39" fill="var(--acc)"/><polygon points="162,43 220,43 212,51 162,51" fill="currentColor"/></g></symbol></svg>
+<a class="bar" href="#anmelden" aria-label="We’re collecting our first members. Join the waitlist."><div class="bt"><div class="g"><span>We’re just getting started</span><i></i><span>Collecting our first members</span><i></i><span>The doors open when enough of us are here</span><i></i><span>Be one of the first on the side street</span><i></i><span>Join the waitlist →</span><i></i></div><div class="g" aria-hidden="true"><span>We’re just getting started</span><i></i><span>Collecting our first members</span><i></i><span>The doors open when enough of us are here</span><i></i><span>Be one of the first on the side street</span><i></i><span>Join the waitlist →</span><i></i></div><div class="g" aria-hidden="true"><span>We’re just getting started</span><i></i><span>Collecting our first members</span><i></i><span>The doors open when enough of us are here</span><i></i><span>Be one of the first on the side street</span><i></i><span>Join the waitlist →</span><i></i></div><div class="g" aria-hidden="true"><span>We’re just getting started</span><i></i><span>Collecting our first members</span><i></i><span>The doors open when enough of us are here</span><i></i><span>Be one of the first on the side street</span><i></i><span>Join the waitlist →</span><i></i></div></div></a>
+<header><div class="wrap"><nav>
+<a class="logo" href="#top" aria-label="Sidestreet.club home"><svg><use href="#m"/></svg></a>
+<div class="links"><a href="#idee">Idea</a><a href="#ablauf">How it works</a><a href="#move">Move</a><a href="#anmelden">Waitlist</a><a class="btn" href="#top">Sign in</a></div>
+</nav></div></header>
+<main id="top">
+<div class="wrap">
+<div class="hero">
+<div>
+<span class="tag">Coming soon</span>
+<h1>The best places are on the <em>side street.</em></h1>
+<p class="lead">Sidestreet connects creative travelers. Share your status, meet people on the spot and discover small, aesthetic places that no travel guide lists and train together along the way.</p>
+<form class="sign" novalidate><p style="position:absolute;left:-9999px" aria-hidden="true"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p><input type="email" name="email" required placeholder="Your email address" aria-label="Email address" autocomplete="email"><button class="btn" type="submit">Join the waitlist</button><label style="display:block;width:100%;flex-basis:100%;font-size:12px;line-height:1.4;margin-top:8px"><input type="checkbox" name="consent" required style="width:auto;margin-right:6px">I agree to receive updates about Sidestreet.club by email. Details in the <a href="/datenschutz.html">privacy policy</a>.</label><p class="msg" role="status"></p></form>
+</div>
+<div class="cards" aria-label="Example view of the app">
+<div class="card a"><div class="who"><div class="av">M</div><div><strong>Mara</strong><br><span style="color:var(--mut);font-size:14px">Photographer</span></div><span class="pill">Example</span></div>
+<dl><dt>Currently in</dt><dd>Lisbon</dd><dt>With</dt><dd>2 people</dd><dt>Until</dt><dd>Sunday</dd><dt>Looking for</dt><dd>Photo spots, café tips</dd></dl>
+<span class="on"><i></i><span>Open to connect</span></span></div>
+<div class="card b"><small>New guide · Example</small><strong>Side alleys that look like film</strong></div>
+<div class="card c"><small>Ping · Example</small><strong>Jonas is here right now too and loves analog photography. Say hi?</strong></div>
+</div>
+</div>
+<div class="road" aria-hidden="true"></div>
+<div class="mq" aria-hidden="true"><div id="mq"><span>Lisbon</span><span>New York</span><span>Tokyo</span><span>Mexico City</span><span>Seoul</span><span>Cape Town</span><span>Marseille</span><span>Berlin</span><span>Lisbon</span><span>New York</span><span>Tokyo</span><span>Mexico City</span><span>Seoul</span><span>Cape Town</span><span>Marseille</span><span>Berlin</span></div></div>
+</div>
+<section id="idee"><div class="wrap split">
+<h2>Not a travel guide. A <em>club</em> for the curious.</h2>
+<div><p>Sidestreet is for people who travel to see, photograph, film, experience and keep moving: creatives who would rather take a turn-off than the main road.</p><p>You show where you are and what you’re looking for. Whoever is nearby notices and can reach out, no career talk involved. Looking for a running partner, a yoga flow or a gym buddy? Same idea: Sidestreet is where travel, creativity and sport meet.</p></div></div></section>
+<section id="ablauf" style="padding-top:0"><div class="wrap">
+<h2>How it works</h2>
+<div class="steps">
+<div class="step"><b>01</b><h3>Set your status</h3><p>Place, how many of you, why you’re there, what you’re looking for and whether you want to connect.</p></div>
+<div class="step"><b>02</b><h3>Meet people</h3><p>Anyone in your city gets a ping. Matching by interests, origin and length of stay.</p></div>
+<div class="step"><b>03</b><h3>Discover guides</h3><p>Locals share small places for photos, videos and good vibes. The community rates and levels them up.</p></div>
+<div class="step"><b>04</b><h3>Move together</h3><p>Join a run, a flow or a lift with people nearby, or host your own session.</p></div>
+<div class="step"><b>05</b><h3>Attend events</h3><p>Brands invite you to run clubs or store openings, perfect places to meet people.</p></div>
+</div></div></section>
+
+<section id="move" class="move"><div class="wrap">
+<span class="tag" style="color:#B8B1A3;border-color:#34332F">New · Run · Yoga · Gym</span>
+<h2>Move while you <em>travel.</em></h2>
+<p class="mlead">Routines are the first thing to go on the road. Find people nearby who want to run, flow or lift, then film it, frame it and grab a coffee after.</p>
+<div class="sp">
+<article class="sc"><svg viewBox="0 0 240 96" role="img" aria-label="Running route"><path d="M6 80H234" stroke="#34332F" stroke-width="2" stroke-dasharray="4 6"/><path d="M10 66C54 66 52 22 102 28S150 78 192 46 224 20 232 26" stroke="#FF6B35" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="10" cy="66" r="6" fill="#F4F0E8"/><circle cx="232" cy="26" r="6" fill="#FF6B35"/></svg>
+<div class="w">Run</div><div class="meta"><b>Sunrise river loop</b><br>Tomorrow, 7:00 · easy 5 km · all paces<br>Meet at the bridge, coffee after.</div>
+<div class="row"><span>6 going</span><span class="ex">Example</span></div></article>
+<article class="sc"><svg viewBox="0 0 240 96" role="img" aria-label="Sunset over the horizon"><path d="M60 76A60 60 0 0 1 180 76" stroke="#34332F" stroke-width="2" fill="none"/><path d="M84 76A36 36 0 0 1 156 76Z" fill="#FF6B35"/><path d="M20 76H220" stroke="#F4F0E8" stroke-width="4" stroke-linecap="round"/><path d="M70 88H170" stroke="#34332F" stroke-width="3" stroke-linecap="round"/></svg>
+<div class="w">Yoga</div><div class="meta"><b>Rooftop flow at sunset</b><br>Fri, 18:30 · all levels<br>Bring a mat, a camera and an open mind.</div>
+<div class="row"><span>9 going</span><span class="ex">Example</span></div></article>
+<article class="sc"><svg viewBox="0 0 240 96" role="img" aria-label="Barbell"><path d="M34 48H206" stroke="#F4F0E8" stroke-width="5" stroke-linecap="round"/><rect x="54" y="20" width="11" height="56" rx="3" fill="#FF6B35"/><rect x="69" y="30" width="9" height="36" rx="3" fill="#FF6B35"/><rect x="162" y="30" width="9" height="36" rx="3" fill="#FF6B35"/><rect x="175" y="20" width="11" height="56" rx="3" fill="#FF6B35"/></svg>
+<div class="w">Gym</div><div class="meta"><b>Lift with locals</b><br>Sat, 10:00 · push day · all levels<br>Find a spotter and the best gym in town.</div>
+<div class="row"><span>4 going</span><span class="ex">Example</span></div></article>
+</div>
+<p class="also"><b>Also on the way:</b><span>Tennis</span><span>Golf</span><span>Anything that gets you moving</span></p>
+<div class="pts">
+<div><h3>Meetups by people, not just brands</h3><p>Anyone can host a run, a flow or a lift in their city. Brands add run clubs and studio sessions on top.</p></div>
+<div><h3>Sport, with taste</h3><p>Sunrise routes, rooftop sessions, the good gym. Sidestreet is about where you move, not only that you do.</p></div>
+<div><h3>Made to be filmed</h3><p>Shoot the route, the light, the coffee after. Share clips with your crew and the city.</p></div>
+</div>
+</div></section>
+
+<section id="anmelden"><div class="wrap"><div class="cta">
+<h2>Be there when the <em>side street</em> opens.</h2>
+<p>Sign up and be among the first to know when Sidestreet launches.</p>
+<form class="sign" novalidate><p style="position:absolute;left:-9999px" aria-hidden="true"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p><input type="email" name="email" required placeholder="Your email address" aria-label="Email address" autocomplete="email"><button class="btn" type="submit">Sign up</button><label style="display:block;width:100%;flex-basis:100%;font-size:12px;line-height:1.4;margin-top:8px"><input type="checkbox" name="consent" required style="width:auto;margin-right:6px">I agree to receive updates about Sidestreet.club by email. Details in the <a href="/datenschutz.html">privacy policy</a>.</label><p class="msg" role="status"></p></form>
+</div></div></section>
+</main>
+<footer><div class="wrap"><svg style="width:68px;height:19px"><use href="#m"/></svg><span>© 2026 Sidestreet.club</span><div class="r"><a href="/impressum.html">Imprint</a><a href="/datenschutz.html">Privacy</a></div></div></footer>
+<dialog id="welcome" aria-labelledby="wt"><div class="dlg">
+<button class="x" type="button" data-close aria-label="Close">×</button>
+<svg class="wm" aria-hidden="true"><use href="#m"/></svg>
+<span class="wl">Before we open the doors</span>
+<h2 id="wt">Welcome to the <em>side street.</em></h2>
+<p>Sidestreet is a club for creative travelers. You share where you are, meet people on the spot, find small aesthetic places and move together.</p>
+<p>Right now we’re collecting our first members. A network is only as good as the people in it, and only together can we build the full vision. So we’re opening the doors once enough of us are here.</p>
+<p>Take a look around, read what we’re building and decide for yourself if you want in.</p>
+<div class="wb"><button class="btn" id="wjoin" type="button">Join the waitlist</button><button class="lk" type="button" data-close>Look around first</button></div>
+<div class="dr" aria-hidden="true"></div>
+</div></dialog>
+<script>
+document.querySelectorAll(".sign").forEach(function(f){
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    var i=f.querySelector('input[type="email"]'),c=f.querySelector('input[name="consent"]'),m=f.querySelector(".msg");
+    if(!i.checkValidity()||!i.value.trim()){m.textContent="Please enter a valid email address.";i.focus();return;}
+    if(!c.checked){m.textContent="Please tick the box to agree.";return;}
+    m.textContent="Sending…";
+    var co=f.querySelector('input[name="company"]');
+    fetch("/.netlify/functions/subscribe",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:i.value.trim(),consent:true,company:co?co.value:""})})
+      .then(function(r){if(!r.ok)throw 0;m.textContent="Almost there! Check your inbox and confirm your email.";i.value="";c.checked=false;})
+      .catch(function(){m.textContent="Something went wrong. Please try again.";});
+  });
+});
+(function(){
+  var d=document.getElementById("welcome");
+  if(!d||typeof d.showModal!=="function")return;
+  function done(){try{sessionStorage.setItem("sidestreet-welcome","1");}catch(e){}}
+  d.addEventListener("close",done);
+  d.addEventListener("click",function(e){if(e.target===d)d.close();});
+  d.querySelectorAll("[data-close]").forEach(function(b){b.addEventListener("click",function(){d.close();});});
+  document.getElementById("wjoin").addEventListener("click",function(){
+    d.close();window.scrollTo({top:0});
+    var i=document.querySelector(".hero .sign input");
+    if(i)setTimeout(function(){i.focus();},250);
+  });
+  var seen=false;try{seen=sessionStorage.getItem("sidestreet-welcome")==="1";}catch(e){}
+  if(!seen)setTimeout(function(){d.showModal();},500);
+})();
+</script>
+</body>
+</html>
