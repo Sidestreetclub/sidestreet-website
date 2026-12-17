@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sidestreet.club – Demo</title>
-<meta name="claude:search" content="Demo landing page of Sidestreet.club, a network for creative travelers. People share their travel status, meet others on the spot, discover guides to aesthetic places and join run, yoga and gym meetups. A welcome pop-up explains that the site is currently collecting its first members. Light editorial design in cream, black and orange with a waitlist sign-up. Similar to a mix of travel community, social network and city guide.">
+<title>Sidestreet.club · A club for creative travelers</title>
 <meta name="description" content="Sidestreet is a club for creative travelers: share your status, meet people on the spot, find aesthetic places and move together. Join the waitlist.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%9B%A3%EF%B8%8F%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-latin-800-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts.css">
 <style>
 :root{--bg:#F4F0E8;--surf:#FBF8F2;--ink:#141413;--mut:#5E5849;--line:#DDD6C6;--acc:#E85A1F;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141413;--surf:#1D1D1B;--ink:#F4F0E8;--mut:#B8B1A3;--line:#34332F;--acc:#FF6B35}}
@@ -26,7 +26,7 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var
 nav{display:flex;align-items:center;gap:28px;height:64px}
 nav .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:15px}
 nav .logo svg{width:68px;height:19px}
-nav .links{margin-left:auto;display:flex;gap:24px;font-size:15px}
+nav .links{margin-left:auto;display:flex;gap:24px;font-size:15px;align-items:center}
 nav .links a{text-decoration:none;color:var(--mut)}nav .links a:hover{color:var(--ink)}
 .btn{display:inline-block;background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:12px 22px;font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer;min-height:44px}
 .btn:not(:disabled):hover{background:var(--acc);color:#fff}
@@ -69,7 +69,7 @@ section{padding:88px 0}
 .cta .btn{background:#FF6B35;color:#141413}.cta .msg{color:#B8B1A3;text-align:center}
 footer{border-top:1px solid var(--line);padding:32px 0 40px;font-size:14px;color:var(--mut)}
 footer .wrap{display:flex;gap:24px;flex-wrap:wrap;align-items:center}footer .r{margin-left:auto;display:flex;gap:20px}
-@media (max-width:860px){.hero,.split{grid-template-columns:1fr;gap:36px}.hero{padding-top:44px}nav .links a:not(.btn){display:none}.card.c{margin-left:0}section{padding:60px 0}.cta{padding:48px 22px}}
+@media (max-width:860px){.hero,.split{grid-template-columns:1fr;gap:36px}.hero{padding-top:44px}nav .links a:not(.btn):not(.about){display:none}nav .links{gap:16px}.card.c{margin-left:0}section{padding:60px 0}.cta{padding:48px 22px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
 .cta em{color:#FF6B35}
 .move{background:#141413;color:#F4F0E8;padding:88px 0;border-top:1px solid #34332F;border-bottom:1px solid #34332F}
@@ -130,24 +130,24 @@ nav .links a.btn:hover{color:#141413}
 <a class="bar" href="#anmelden" aria-label="We’re collecting our first members. Join the waitlist."><div class="bt"><div class="g"><span>We’re just getting started</span><i></i><span>Collecting our first members</span><i></i><span>The doors open when enough of us are here</span><i></i><span>Be one of the first on the side street</span><i></i><span>Join the waitlist →</span><i></i></div><div class="g" aria-hidden="true"><span>We’re just getting started</span><i></i><span>Collecting our first members</span><i></i><span>The doors open when enough of us are here</span><i></i><span>Be one of the first on the side street</span><i></i><span>Join the waitlist →</span><i></i></div><div class="g" aria-hidden="true"><span>We’re just getting started</span><i></i><span>Collecting our first members</span><i></i><span>The doors open when enough of us are here</span><i></i><span>Be one of the first on the side street</span><i></i><span>Join the waitlist →</span><i></i></div><div class="g" aria-hidden="true"><span>We’re just getting started</span><i></i><span>Collecting our first members</span><i></i><span>The doors open when enough of us are here</span><i></i><span>Be one of the first on the side street</span><i></i><span>Join the waitlist →</span><i></i></div></div></a>
 <header><div class="wrap"><nav>
 <a class="logo" href="#top" aria-label="Sidestreet.club home"><svg><use href="#m"/></svg></a>
-<div class="links"><a href="#idee">Idea</a><a href="#ablauf">How it works</a><a href="#move">Move</a><a href="#anmelden">Waitlist</a><a class="btn" href="#top" data-open="signin">Sign in</a></div>
+<div class="links"><a href="#idee">Idea</a><a href="#ablauf">How it works</a><a href="#move">Move</a><a class="about" href="about.html">About us</a><a href="#anmelden">Waitlist</a><a class="btn" href="#top" data-open="signin">Sign in</a></div>
 </nav></div></header>
 <main id="top">
 <div class="wrap">
 <div class="hero">
 <div>
-<span class="tag">Demo · coming soon</span>
+<span class="tag">Waitlist now open</span>
 <h1>The best places are on the <em>side street.</em></h1>
 <p class="lead">Sidestreet connects creative travelers. Share your status, meet people on the spot and discover small, aesthetic places that no travel guide lists and train together along the way.</p>
 <form class="sign" novalidate><span style="position:absolute;left:-9999px" aria-hidden="true"><label>Leave this empty <input type="text" name="company" tabindex="-1" autocomplete="off"></label></span><input type="email" name="email" required placeholder="Your email address" aria-label="Email address" autocomplete="email"><button class="btn" type="submit">Join the waitlist</button><label class="ok"><input type="checkbox" required><span>I’ve read the <a href="/datenschutz.html">privacy policy</a> and want to receive the Sidestreet newsletter. I can unsubscribe at any time.</span></label>
 <p class="msg" role="status"></p></form>
 </div>
-<div class="cards" aria-label="Example view of the app">
-<div class="card a"><div class="who"><div class="av">M</div><div><strong>Mara</strong><br><span style="color:var(--mut);font-size:14px">Photographer</span></div><span class="pill">Example</span></div>
+<div class="cards" aria-label="Preview of the app">
+<div class="card a"><div class="who"><div class="av">M</div><div><strong>Mara</strong><br><span style="color:var(--mut);font-size:14px">Photographer</span></div><span class="pill">Preview</span></div>
 <dl><dt>Currently in</dt><dd>Lisbon</dd><dt>With</dt><dd>2 people</dd><dt>Until</dt><dd>Sunday</dd><dt>Looking for</dt><dd>Photo spots, café tips</dd></dl>
 <span class="on"><i></i><span>Open to connect</span></span></div>
-<div class="card b"><small>New guide · Example</small><strong>Side alleys that look like film</strong></div>
-<div class="card c"><small>Ping · Example</small><strong>Jonas is here right now too and loves analog photography. Say hi?</strong></div>
+<div class="card b"><small>New guide · Preview</small><strong>Side alleys that look like film</strong></div>
+<div class="card c"><small>Ping · Preview</small><strong>Jonas is here right now too and loves analog photography. Say hi?</strong></div>
 </div>
 </div>
 <div class="road" aria-hidden="true"></div>
@@ -173,13 +173,13 @@ nav .links a.btn:hover{color:#141413}
 <div class="sp">
 <article class="sc"><svg viewBox="0 0 240 96" role="img" aria-label="Running route"><path d="M6 80H234" stroke="#34332F" stroke-width="2" stroke-dasharray="4 6"/><path d="M10 66C54 66 52 22 102 28S150 78 192 46 224 20 232 26" stroke="#FF6B35" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="10" cy="66" r="6" fill="#F4F0E8"/><circle cx="232" cy="26" r="6" fill="#FF6B35"/></svg>
 <div class="w">Run</div><div class="meta"><b>Sunrise river loop</b><br>Tomorrow, 7:00 · easy 5 km · all paces<br>Meet at the bridge, coffee after.</div>
-<div class="row"><span>6 going</span><span class="ex">Example</span></div></article>
+<div class="row"><span>6 going</span><span class="ex">Preview</span></div></article>
 <article class="sc"><svg viewBox="0 0 240 96" role="img" aria-label="Sunset over the horizon"><path d="M60 76A60 60 0 0 1 180 76" stroke="#34332F" stroke-width="2" fill="none"/><path d="M84 76A36 36 0 0 1 156 76Z" fill="#FF6B35"/><path d="M20 76H220" stroke="#F4F0E8" stroke-width="4" stroke-linecap="round"/><path d="M70 88H170" stroke="#34332F" stroke-width="3" stroke-linecap="round"/></svg>
 <div class="w">Yoga</div><div class="meta"><b>Rooftop flow at sunset</b><br>Fri, 18:30 · all levels<br>Bring a mat, a camera and an open mind.</div>
-<div class="row"><span>9 going</span><span class="ex">Example</span></div></article>
+<div class="row"><span>9 going</span><span class="ex">Preview</span></div></article>
 <article class="sc"><svg viewBox="0 0 240 96" role="img" aria-label="Barbell"><path d="M34 48H206" stroke="#F4F0E8" stroke-width="5" stroke-linecap="round"/><rect x="54" y="20" width="11" height="56" rx="3" fill="#FF6B35"/><rect x="69" y="30" width="9" height="36" rx="3" fill="#FF6B35"/><rect x="162" y="30" width="9" height="36" rx="3" fill="#FF6B35"/><rect x="175" y="20" width="11" height="56" rx="3" fill="#FF6B35"/></svg>
 <div class="w">Gym</div><div class="meta"><b>Lift with locals</b><br>Sat, 10:00 · push day · all levels<br>Find a spotter and the best gym in town.</div>
-<div class="row"><span>4 going</span><span class="ex">Example</span></div></article>
+<div class="row"><span>4 going</span><span class="ex">Preview</span></div></article>
 </div>
 <p class="also"><b>Also on the way:</b><span>Tennis</span><span>Golf</span><span>Anything that gets you moving</span></p>
 <div class="pts">
@@ -196,7 +196,7 @@ nav .links a.btn:hover{color:#141413}
 <p class="msg" role="status"></p></form>
 </div></div></section>
 </main>
-<footer><div class="wrap"><svg style="width:68px;height:19px"><use href="#m"/></svg><span>© 2026 Sidestreet.club · Demo version</span><div class="r"><a href="/contact.html">Contact</a><a href="/impressum.html">Imprint</a><a href="/datenschutz.html">Privacy</a></div></div></footer>
+<footer><div class="wrap"><svg style="width:68px;height:19px"><use href="#m"/></svg><span>© 2026 Sidestreet.club</span><div class="r"><a href="about.html">About us</a><a href="/contact.html">Contact</a><a href="/impressum.html">Imprint</a><a href="/datenschutz.html">Privacy</a></div></div></footer>
 <dialog id="welcome" class="dg" aria-labelledby="wt"><div class="dlg">
 <button class="x" type="button" data-close aria-label="Close">×</button>
 <svg class="wm" aria-hidden="true"><use href="#m"/></svg>
@@ -216,15 +216,6 @@ nav .links a.btn:hover{color:#141413}
 <p>Sign in arrives with the launch. Until then we’re collecting our first members and building the street, one stripe at a time.</p>
 <p>Join the waitlist and we’ll let you know the moment your key works.</p>
 <div class="wb"><button class="btn" type="button" data-join>Join the waitlist</button><button class="lk" type="button" data-close>Okay, got it</button></div>
-<div class="dr" aria-hidden="true"></div>
-</div></dialog>
-<dialog id="privacy" class="dg" aria-labelledby="pt"><div class="dlg">
-<button class="x" type="button" data-close aria-label="Close">×</button>
-<svg class="wm" aria-hidden="true"><use href="#m"/></svg>
-<span class="wl">Privacy</span>
-<h2 id="pt">Privacy <em>policy</em></h2>
-<p>Our privacy policy is being finalised and will be published here before Sidestreet launches.</p>
-<div class="wb"><button class="btn" type="button" data-close>Close</button></div>
 <div class="dr" aria-hidden="true"></div>
 </div></dialog>
 <script>
